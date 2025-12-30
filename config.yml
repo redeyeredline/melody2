@@ -1,7 +1,7 @@
 plex:
-  url: "YOUR PLEX URL HERE"                     # The URL of your Plex Media Server
-  token: "YOUR PLEX TOKEN HERE"                     # Your Plex API authentication token
-  music_library: "YOUR MUSIC LIBRARY HERE"                            # The name of your Plex music library
+  url: "http://192.168.1.3:32400"                     # The URL of your Plex Media Server
+  token: "J5uWg5_i8WRrHz3oWUz9"                     # Your Plex API authentication token
+  music_library: "Music"                            # The name of your Plex music library
 
 
 playlist:
